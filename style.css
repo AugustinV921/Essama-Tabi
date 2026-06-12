@@ -1,0 +1,268 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f5f5f5;
+    color:#222;
+    padding:20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ==========================================
+   EN-TETE
+========================================== */
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.description{
+    color:#666;
+    font-size:16px;
+}
+
+/* ==========================================
+   INFORMATIONS DU JEU
+========================================== */
+
+.infos-jeu{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    margin-bottom:30px;
+    flex-wrap:wrap;
+}
+
+.score-box{
+    background:#ffffff;
+    border:1px solid #d0d0d0;
+    border-radius:10px;
+    padding:15px;
+    width:180px;
+    text-align:center;
+}
+
+.score-box h3{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.score-box span{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.tour-box{
+    flex:1;
+    text-align:center;
+}
+
+#tour{
+    font-size:24px;
+}
+
+/* ==========================================
+   PLATEAU
+========================================== */
+
+.plateau-container{
+    background:#d8c3a5;
+    padding:30px;
+    border-radius:20px;
+    width:fit-content;
+    margin:auto;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+.ligne-plateau{
+    display:flex;
+    justify-content:center;
+    margin:12px 0;
+}
+
+/* ==========================================
+   CASES DU SONGO
+========================================== */
+
+.case{
+    width:85px;
+    height:85px;
+
+    margin:6px;
+
+    background:#b98b5f;
+
+    border:2px solid #8a6845;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    font-size:24px;
+    font-weight:bold;
+
+    color:#ffffff;
+
+    transition:all 0.2s ease;
+}
+
+.case:hover{
+    transform:scale(1.05);
+}
+
+.case.joueur1{
+    border:3px solid #2d6cdf;
+}
+
+.case.joueur2{
+    border:3px solid #d43c3c;
+}
+
+.case.vide{
+    background:#a59a8d;
+}
+
+/* ==========================================
+   BOUTON
+========================================== */
+
+.actions{
+    text-align:center;
+    margin-top:30px;
+}
+
+#nouvellePartie{
+    background:#444;
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:0.2s;
+}
+
+#nouvellePartie:hover{
+    background:#222;
+}
+
+/* ==========================================
+   REGLES
+========================================== */
+
+.regles{
+    margin-top:40px;
+
+    background:#ffffff;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.regles h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.regles ul{
+    padding-left:25px;
+}
+
+.regles li{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+/* ==========================================
+   FIN DE PARTIE
+========================================== */
+
+.message-fin{
+    margin-top:25px;
+    text-align:center;
+}
+
+#gagnant{
+    color:#222;
+    font-size:28px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media screen and (max-width:900px){
+
+    .infos-jeu{
+        flex-direction:column;
+    }
+
+    .score-box{
+        width:100%;
+        max-width:250px;
+    }
+
+    .case{
+        width:65px;
+        height:65px;
+        font-size:20px;
+    }
+
+    #tour{
+        font-size:20px;
+    }
+}
+
+@media screen and (max-width:600px){
+
+    body{
+        padding:10px;
+    }
+
+    .plateau-container{
+        padding:15px;
+    }
+
+    .case{
+        width:45px;
+        height:45px;
+        margin:3px;
+        font-size:16px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    #tour{
+        font-size:18px;
+    }
+}

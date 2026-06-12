@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Great Songo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1> SONGO</h1>
+            <p class="description">
+                Jeu traditionnel africain de stratégie
+            </p>
+        </header>
+
+        <section class="infos-jeu">
+
+            <div class="score-box">
+                <h3>Joueur 1</h3>
+                <span id="score1">0</span>
+            </div>
+
+            <div class="tour-box">
+                <h2 id="tour">
+                    Tour du Joueur 1
+                </h2>
+            </div>
+
+            <div class="score-box">
+                <h3>Joueur 2</h3>
+                <span id="score2">0</span>
+            </div>
+
+        </section>
+
+        <section class="plateau-container">
+
+            <!-- Ligne du Joueur 2 -->
+            <div id="ligne-joueur2" class="ligne-plateau">
+                <!-- Générée automatiquement par JavaScript -->
+            </div>
+
+            <!-- Ligne du Joueur 1 -->
+            <div id="ligne-joueur1" class="ligne-plateau">
+                <!-- Générée automatiquement par JavaScript -->
+            </div>
+
+        </section>
+
+        <section class="actions">
+
+            <button id="nouvellePartie"
+                    onclick="nouvellePartie()">
+                 Nouvelle Partie
+            </button>
+
+        </section>
+
+        <section class="regles">
+
+            <h3>Règles simplifiées</h3>
+
+            <ul>
+                <li>Chaque joueur possède 7 cases.</li>
+                <li>Chaque case contient 5 graines au départ.</li>
+                <li>Le joueur choisit une case de son camp.</li>
+                <li>Les graines sont distribuées une à une dans les cases suivantes.</li>
+                <li>Une capture est réalisée lorsque la dernière graine tombe dans une case adverse contenant alors 2 ou 3 graines.</li>
+                <li>Le joueur ayant le plus grand score remporte la partie.</li>
+            </ul>
+
+        </section>
+
+        <section id="message-fin" class="message-fin">
+
+            <h2 id="gagnant"></h2>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
